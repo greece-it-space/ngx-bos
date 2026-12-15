@@ -1,0 +1,1 @@
+var t=[{path:``,loadComponent:()=>import(`./chunk-BAJ6-t3a.js`).then(o=>o.TasksComponent)}];export{t as routes};

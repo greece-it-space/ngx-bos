@@ -1,0 +1,1 @@
+var t=[{path:``,loadComponent:()=>import(`./chunk-0aH5CVLV.js`).then(o=>o.NotificationsComponent)}];export{t as routes};
